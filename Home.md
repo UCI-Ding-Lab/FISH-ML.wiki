@@ -15,7 +15,7 @@
 
 > UCI Ding Lab: FISH-ML is already installed on our desktop, skip the installation part.
 
-
+<br><br>
 
 #### Environment Checklist
 
@@ -23,7 +23,7 @@
 - Assets folder download [here](google.com). Place under project directory.
 - GroundingDino checkpoints and config.
 
-
+<br><br>
 
 #### Library Checklist
 
@@ -38,7 +38,7 @@ Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed
 | tkinter    | groundingdino    | jupyter        |
 |            | segment_anything | tifffile       |
 
-
+<br><br>
 
 #### Structure
 
@@ -66,7 +66,7 @@ Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed
 
 `archive/` - Advanced: notes and development progresses
 
-
+<br><br>
 
 #### Usage
 
@@ -82,13 +82,13 @@ Open CMD (Windows) / Terminal (Mac):
 python3 fishGUI.py
 ```
 
-
+<br><br>
 
 ##### Pipeline
 
 Coming soon...
 
-
+<br><br>
 
 ### GUI: Import Images & Select
 
@@ -98,7 +98,7 @@ Coming soon...
 2. Click on import button, select the target folder
 3. Images appear on scrollbar.
 
-
+<br><br>
 
 #### View & Select
 
@@ -109,7 +109,7 @@ Select mode can help our user select out useless images. These images will not b
 3. All images are selected by default. Click on any image on scrollbar to discard it, which indicate by a red cross.
 4. Toggle the `Select` button again to confirm. Note: Abandoned images will not ever show on the GUI again. This operation will not delete the original .tif file.
 
-
+<br><br>
 
 ### GUI: Generate & Adjust BBOX
 
@@ -117,7 +117,7 @@ Select mode can help our user select out useless images. These images will not b
 
 Model begins its calculation right after any import. A image had BBOX successfully generated will have a blue dot indicator on the top right corner of abstract. `BBOX` button is also a toggle switch for BBOX mode, where you can add, remove, free form bonding box.
 
-
+<br><br>
 
 #### Create, Del, Edit BBOX
 
@@ -126,7 +126,7 @@ Model begins its calculation right after any import. A image had BBOX successful
 3. `Backspace <-` is the shortcut for delete, and the add new box button is located in the tool bank on the right.
 4. Toggle `BBOX` button again to save any BBOX changes.
 
-
+<br><br>
 
 ### GUI: Predict & Fine Edit Segmentation
 
@@ -134,7 +134,7 @@ Model begins its calculation right after any import. A image had BBOX successful
 
 Once `Segmentation` button is toggled and the program enters segmentation mode, our finetuned SAM model starts running foreground and gives segmentation. GUI is designed in lazy mode due to the latency of prediction. A orange button will appear under the blue indicator for BBOX if a segmentation had been generated.
 
-
+<br><br>
 
 #### Fine Edit
 
@@ -143,7 +143,7 @@ Once `Segmentation` button is toggled and the program enters segmentation mode, 
 3. Click on background or any other cell to de-select.
 4. Adject pen size on the slide bar in the tool bank on the right side.
 
-
+<br><br>
 
 ### GUI: Save & Load Progress
 
@@ -153,13 +153,13 @@ Once `Segmentation` button is toggled and the program enters segmentation mode, 
 
 `Save Progress`  and `Load Progress` button are located on the top right corner. A pop up window would prompt you to give a file name for the `.pkl` file. This pickle file will save any progress you made include selection, BBOX changes, segment changes, etc...
 
-
+<br><br>
 
 #### Advanced: Format
 
 `bundle` object is used to pack and unpack our abstract pool. If no BBOX or segmentation generated, a empty list will be stored. No image raw data will be included, only the path.
 
-
+<br><br>
 
 ### GUI: Export to MATLAB
 
