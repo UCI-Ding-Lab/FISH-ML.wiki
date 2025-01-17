@@ -15,8 +15,6 @@
 
 > UCI Ding Lab: FISH-ML is already installed on our desktop, skip the installation part.
 
-<br>
-
 #### Environment Checklist
 
 - Python 3.11+ (3.11.7 is the development environment)
