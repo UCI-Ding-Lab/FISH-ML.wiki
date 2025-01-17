@@ -46,7 +46,7 @@ Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed
 
 `train_utils/` - Advanced: groundingdino finetune
 
-- pkl2coco.py` - pickle object to COCO dataset
+- `pkl2coco.py` - pickle object to COCO dataset
 
 - `tif2jpg.py` - .tif HDR greyscale image to RGB .jpg
 
