@@ -1,6 +1,6 @@
 # FISH‐ML: Zero Shot Cell Image Segmentation
 
-### Table of Content
+## Table of Content
 
 1. Installation & Open
 2. GUI: Import Images & Select
@@ -11,11 +11,11 @@
 
 <br>
 
-### Installation & Open
+## Installation & Open
 
 > UCI Ding Lab: FISH-ML is already installed on our desktop, skip the installation part.
 
-#### Environment Checklist
+### Environment Checklist
 
 - Python 3.11+ (3.11.7 is the development environment)
 - Assets folder download [here](google.com). Place under project directory.
@@ -23,7 +23,7 @@
 
 <br>
 
-#### Library Checklist
+### Library Checklist
 
 Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed for general user who's not intend to fine tune our model further. 
 
@@ -38,7 +38,7 @@ Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed
 
 <br>
 
-#### Structure
+### Structure
 
 `fishCore.py` - Model loader, predict functions, wrappers
 
@@ -66,9 +66,9 @@ Anaconda or Miniconda is recommended. The `Support & Util` category isn't needed
 
 <br>
 
-#### Usage
+### Usage
 
-##### GUI
+#### GUI
 
 > UCI Ding Lab: config.ini edited.
 
@@ -82,15 +82,15 @@ python3 fishGUI.py
 
 <br>
 
-##### Pipeline
+#### Pipeline
 
 Coming soon...
 
 <br>
 
-### GUI: Import Images & Select
+## GUI: Import Images & Select
 
-#### Import by Folder
+### Import by Folder
 
 1. Place `.tif` images inside folder
 2. Click on import button, select the target folder
@@ -98,7 +98,7 @@ Coming soon...
 
 <br>
 
-#### View & Select
+### View & Select
 
 Select mode can help our user select out useless images. These images will not be saved and export to pickle file / MATLAB .mat / dataset .arrow files.
 
@@ -109,15 +109,15 @@ Select mode can help our user select out useless images. These images will not b
 
 <br>
 
-### GUI: Generate & Adjust BBOX
+## GUI: Generate & Adjust BBOX
 
-#### Grounding Dino Generation
+### Grounding Dino Generation
 
 Model begins its calculation right after any import. A image had BBOX successfully generated will have a blue dot indicator on the top right corner of abstract. `BBOX` button is also a toggle switch for BBOX mode, where you can add, remove, free form bonding box.
 
 <br>
 
-#### Create, Del, Edit BBOX
+### Create, Del, Edit BBOX
 
 1. Click on any BBOX to edit, border will turn orange upon selected.
 2. There are four anchor for triangular free form, and one anchor on the bottom for shifting, drag to edit.
@@ -126,15 +126,15 @@ Model begins its calculation right after any import. A image had BBOX successful
 
 <br>
 
-### GUI: Predict & Fine Edit Segmentation
+## GUI: Predict & Fine Edit Segmentation
 
-#### SAM
+### SAM
 
 Once `Segmentation` button is toggled and the program enters segmentation mode, our finetuned SAM model starts running foreground and gives segmentation. GUI is designed in lazy mode due to the latency of prediction. A orange button will appear under the blue indicator for BBOX if a segmentation had been generated.
 
 <br>
 
-#### Fine Edit
+### Fine Edit
 
 1. Click on any cell segment area to start. Segment is selected when it turned cyan.
 2. `Brush` can add area, `Eraser` can remove area, both need to performed on selected segment.
@@ -143,9 +143,9 @@ Once `Segmentation` button is toggled and the program enters segmentation mode, 
 
 <br>
 
-### GUI: Save & Load Progress
+## GUI: Save & Load Progress
 
-#### SL
+### SL
 
 > UCI Ding Lab: Save function is for our training, .pkl files will be unpacked and used as our new datasets. Please ensure the accuracy on the uploaded ones that puts in actually use, otherwise it can be a good feature for software failure backup and progress saving.
 
@@ -153,12 +153,12 @@ Once `Segmentation` button is toggled and the program enters segmentation mode, 
 
 <br>
 
-#### Advanced: Format
+### Advanced: Format
 
 `bundle` object is used to pack and unpack our abstract pool. If no BBOX or segmentation generated, a empty list will be stored. No image raw data will be included, only the path.
 
 <br>
 
-### GUI: Export to MATLAB
+## GUI: Export to MATLAB
 
 **For UCI Ding Lab users only**, the export button on the right bottom corner will grab everything into a `.mat` file that has the same format as our training data file.
