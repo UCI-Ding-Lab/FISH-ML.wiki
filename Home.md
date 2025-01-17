@@ -86,7 +86,7 @@ python3 fishGUI.py
 
 Coming soon...
 
-<br>
+<a href="https://ibb.co/RB1RHY2"><img src="https://i.ibb.co/dLS8KjB/select.png" alt="select" border="0"></a>
 
 ## GUI: Import Images & Select
 
@@ -107,7 +107,7 @@ Select mode can help our user select out useless images. These images will not b
 3. All images are selected by default. Click on any image on scrollbar to discard it, which indicate by a red cross.
 4. Toggle the `Select` button again to confirm. Note: Abandoned images will not ever show on the GUI again. This operation will not delete the original .tif file.
 
-<br>
+<a href="https://ibb.co/qMw73f6"><img src="https://i.ibb.co/gMCmLpY/bbox.png" alt="bbox" border="0"></a>
 
 ## GUI: Generate & Adjust BBOX
 
@@ -124,7 +124,7 @@ Model begins its calculation right after any import. A image had BBOX successful
 3. `Backspace <-` is the shortcut for delete, and the add new box button is located in the tool bank on the right.
 4. Toggle `BBOX` button again to save any BBOX changes.
 
-<br>
+<a href="https://ibb.co/jfKXtSd"><img src="https://i.ibb.co/KhZvnJY/segment.png" alt="segment" border="0"></a>
 
 ## GUI: Predict & Fine Edit Segmentation
 
@@ -141,7 +141,7 @@ Once `Segmentation` button is toggled and the program enters segmentation mode, 
 3. Click on background or any other cell to de-select.
 4. Adject pen size on the slide bar in the tool bank on the right side.
 
-<br>
+<a href="https://ibb.co/WHN16DV"><img src="https://i.ibb.co/D1PntGr/save.png" alt="save" border="0"></a>
 
 ## GUI: Save & Load Progress
 
