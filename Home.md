@@ -9,8 +9,6 @@
 5. GUI: Save & Load Progress
 6. GUI: Export to MATLAB
 
-<!-- E -->
-
 ### Installation & Open
 
 > UCI Ding Lab: FISH-ML is already installed on our desktop, skip the installation part.
